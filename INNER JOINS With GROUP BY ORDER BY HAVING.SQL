@@ -1,6 +1,10 @@
 /*
 Business Question:
-Show the CompanyName and total freight cost (TotalFreight) for customers whose total freight is greater than 1000, sorted from highest TotalFreight to lowest.
+Show the CompanyName and total freight cost (TotalFreight) for customers whose total freight is greater than 1000, sorted from highest TotalFreight to lowest.*/
+
+
+
+
 SELECT
 c.CompanyName,
 COUNT (o.freight) AS Totalfreight
