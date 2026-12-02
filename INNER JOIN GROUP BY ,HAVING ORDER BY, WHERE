@@ -1,0 +1,14 @@
+/*
+Business Question:
+Show the Country and total number of orders (TotalOrders) placed by customers in 1997, only for countries with more than 20 orders, sorted from highest TotalOrders to lowest.*/
+
+SELECT
+    c.Country,
+    COUNT(o.OrderID) AS TotalOrders
+FROM dbo.Orders AS o
+INNER JOIN dbo.Customers AS c
+    ON o.CustomerID = c.CustomerID
+WHERE YEAR(o.OrderDate) = 1997
+GROUP BY c.Country
+HAVING COUNT(o.OrderID) > 20
+ORDER BY TotalOrders DESC;
