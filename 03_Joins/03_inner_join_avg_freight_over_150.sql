@@ -1,5 +1,5 @@
 */Business Question:
-Show the CompanyName and average freight cost (AvgFreight) for customers whose orders have an average freight greater than 150, sorted* / 
+Show the CompanyName and average freight cost (AvgFreight) for customers whose orders have an average freight greater than 150, sorted*/ 
  from highest AvgFreight to lowest.*/
 
 
